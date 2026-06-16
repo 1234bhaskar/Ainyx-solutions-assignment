@@ -99,7 +99,7 @@ func (s *userService) UpdateUser(ctx context.Context, id int32, req models.Updat
 	s.logger.Info("user updated", zap.Int32("id", user.ID), zap.String("name", user.Name))
 
 	return models.UserResponse{
-		// ID:   user.ID,
+		ID:   user.ID,
 		Name: user.Name,
 		Dob:  user.Dob.Format("2006-01-02"),
 	}, nil
